@@ -1,10 +1,10 @@
 1. View styles CSS on the main page
 2. checking back to top
 3. checking of dialogue with the manager
-4.  if a new user: * then there should be a reference to the registration,
-                  * button to go to the catalog,
-                  * footer(Autor werden,Impressum,AGB,Datenschutz,Widerruf)
-                  * header(Autor werden,Konto erstellen,Anmelden,Hilfe)
+4.  if a new user: * * then there should be a reference to the registration,
+*                   * button to go to the catalog,
+*                   * footer(Autor werden,Impressum,AGB,Datenschutz,Widerruf)
+*                   * header(Autor werden,Konto erstellen,Anmelden,Hilfe)
    registered user(seller): * in the header should be user foto and UserName
                    * button to go to the catalog,
                    * footer(Impressum,AGB,Datenschutz,Widerruf)
