@@ -30,12 +30,12 @@ All fields must be saved
 7.Author Werden
 8.Abmelden
 for administration:
-* Mein Profil,
-* Mein Lehrerheld,
-* Administration(Produkte Übersicht),
-* Hilfe,
-* Author werden,
-* Abmelden
+        * Mein Profil,
+        * Mein Lehrerheld,
+        * Administration(Produkte Übersicht),
+        * Hilfe,
+        * Author werden,
+        * Abmelden
 Administration(product(new,all))sorting, See commission invoices
 9. catalog: sorting, product card, preview,search testing
 
