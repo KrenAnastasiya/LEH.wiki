@@ -2,13 +2,17 @@
 ***
 LEN-2908
 check-list(smoke tests)
-1. Проверка регистрации
-2. Проверка покупки товара(оплата тремя способами)
-3. Вход выход
-4. добавление продукта
-5. Изменение данных пользователя
-6. Изменение данных товара
-7. Превью
-8. Восстановление пароля
-9. Загрузка файлов
-10. Отображение продуктов
+
+***
+1. Check registration
+2. Check product purchase (payment in three ways)
+3. Input Output
+4. The addition of the product
+5. Change user data
+6. Changing Product Information
+7. Preview
+8. Password Recovery
+9. Uploading files
+10. Display of products
+11. Administrator: editing products, addition, deletion
+***
