@@ -1,3 +1,5 @@
+
+***
 LEN-2908
 check-list(smoke tests)
 1. Проверка регистрации
